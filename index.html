@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BukovskyART — Official Apparel & Graphic Art Showcase</title>
+  <meta name="description" content="Discover the top-selling graphic apparel, hoodies, and gifts by BukovskyART. Official showcase with direct TeePublic store links.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Space Grotesk"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0fdf4',
+              500: '#22c55e',
+              600: '#16a34a',
+              amber: '#f59e0b',
+              purple: '#8b5cf6',
+              cyan: '#06b6d4',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #0b0f19;
+      color: #f1f5f9;
+    }
+    .glass-nav {
+      background: rgba(11, 15, 25, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .product-card {
+      background: linear-gradient(180deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.9) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(34, 197, 94, 0.4);
+      box-shadow: 0 20px 35px -10px rgba(34, 197, 94, 0.15);
+    }
+    .glow-bg {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 1200px;
+      height: 480px;
+      background: radial-gradient(circle at 50% 20%, rgba(34, 197, 94, 0.12) 0%, rgba(6, 182, 212, 0.05) 50%, transparent 80%);
+      pointer-events: none;
+      z-index: 0;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-emerald-500 selection:text-black">
+  <div class="glow-bg"></div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-emerald-500 via-teal-400 to-cyan-500 flex items-center justify-center font-display font-bold text-black text-xl shadow-lg shadow-emerald-500/20">
+          B
+        </div>
+        <div>
+          <span class="font-display font-bold text-xl tracking-tight text-white block">BukovskyART</span>
+          <span class="text-xs text-emerald-400 font-medium flex items-center gap-1">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Artisan Official Storefront
+          </span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="https://www.instagram.com/bukovskyart" target="_blank" rel="noopener noreferrer" 
+           class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold text-slate-300 hover:text-white bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700 transition">
+          <svg class="w-4 h-4 fill-current text-pink-500" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @bukovskyart
+        </a>
+        <a href="https://www.teepublic.com/user/bukovskyart" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-bold text-black bg-emerald-400 hover:bg-emerald-300 shadow-lg shadow-emerald-500/25 transition-all">
+          <span>All 2,670+ Designs</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 relative z-10">
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-10 text-center">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 mb-6">
+        <span>✨ Official Artist Portfolio & Top Selling Gallery</span>
+      </div>
+      
+      <h1 class="font-display text-4xl sm:text-6xl font-extrabold text-white tracking-tight max-w-4xl mx-auto leading-tight">
+        Wear Your Humor, Passions & <span class="bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent">Festive Spirit</span>
+      </h1>
+      
+      <p class="mt-4 text-slate-400 text-base sm:text-lg max-w-2xl mx-auto">
+        Explore the 30 all-time best-selling designs by BukovskyART. Available on premium classic t-shirts, cozy hoodies, stickers, and home decor with worldwide shipping.
+      </p>
+
+      <!-- Holiday Promotion Callout -->
+      <div class="mt-8 max-w-3xl mx-auto bg-gradient-to-r from-red-950/40 via-emerald-950/40 to-slate-900 border border-emerald-500/30 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xl">
+        <div class="flex items-center gap-3 text-left">
+          <div class="text-3xl">🎄</div>
+          <div>
+            <div class="font-bold text-white text-sm sm:text-base">Q4 Holiday & Christmas Season Sale</div>
+            <div class="text-xs sm:text-sm text-slate-300">Holiday graphic tees, Grinchmas, Stitchmas & ugly sweater party outfits from $16.00!</div>
+          </div>
+        </div>
+        <button onclick="filterCategory('holidays')" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white font-bold text-xs uppercase tracking-wider transition whitespace-nowrap shadow-lg shadow-red-600/30">
+          View Holiday Top Picks
+        </button>
+      </div>
+
+      <!-- Search & Filters -->
+      <div class="mt-12 max-w-5xl mx-auto space-y-5">
+        <!-- Live Search -->
+        <div class="relative max-w-xl mx-auto">
+          <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          </div>
+          <input type="text" id="searchInput" placeholder="Search top designs (e.g. Grinch, Stitch, Eclipse, Introvert, Music)..." 
+                 class="w-full pl-11 pr-4 py-3.5 bg-slate-900/90 border border-slate-700/80 rounded-2xl text-white placeholder-slate-500 text-sm focus:outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 transition shadow-inner">
+        </div>
+
+        <!-- Category Pills -->
+        <div class="flex flex-wrap items-center justify-center gap-2 pt-2" id="categoryContainer">
+          <button onclick="filterCategory('all')" data-cat="all" class="cat-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-emerald-500 text-black shadow-md shadow-emerald-500/20">
+            All Best Sellers (30)
+          </button>
+          <button onclick="filterCategory('holidays')" data-cat="holidays" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-slate-800/80 hover:bg-slate-700 text-slate-300">
+            🎄 Christmas & Holidays (10)
+          </button>
+          <button onclick="filterCategory('sarcasm')" data-cat="sarcasm" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-slate-800/80 hover:bg-slate-700 text-slate-300">
+            💬 Humor & Sarcasm (5)
+          </button>
+          <button onclick="filterCategory('space')" data-cat="space" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-slate-800/80 hover:bg-slate-700 text-slate-300">
+            🌌 Eclipse & Space (4)
+          </button>
+          <button onclick="filterCategory('music')" data-cat="music" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-slate-800/80 hover:bg-slate-700 text-slate-300">
+            🎸 Music & Street (4)
+          </button>
+          <button onclick="filterCategory('travel')" data-cat="travel" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-slate-800/80 hover:bg-slate-700 text-slate-300">
+            🌷 Travel & Heritage (3)
+          </button>
+          <button onclick="filterCategory('food')" data-cat="food" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-slate-800/80 hover:bg-slate-700 text-slate-300">
+            🍕 Food & Quirky (4)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-24">
+      <div class="flex items-center justify-between pb-6 mb-6 border-b border-slate-800">
+        <div class="text-sm text-slate-400 font-medium">
+          Showing <span id="visibleCount" class="text-white font-bold">30</span> designs
+        </div>
+        <div class="text-xs text-emerald-400 font-semibold flex items-center gap-1.5 bg-emerald-950/40 border border-emerald-500/20 px-3 py-1 rounded-lg">
+          <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          Highest Lifetime Sales
+        </div>
+      </div>
+
+      <div id="gridContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Cards injected dynamically by JS -->
+      </div>
+
+      <div id="noResults" class="hidden text-center py-20">
+        <div class="text-5xl mb-4">🔍</div>
+        <h3 class="text-xl font-bold text-white mb-2">No matching designs found</h3>
+        <p class="text-slate-400 text-sm">Try searching for other keywords or clear filters.</p>
+        <button onclick="resetFilters()" class="mt-4 px-5 py-2.5 rounded-xl bg-slate-800 text-white font-semibold text-xs hover:bg-slate-700 transition">
+          Clear Search & Show All
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 border-t border-slate-800/80 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="text-center md:text-left">
+        <div class="font-display font-bold text-lg text-white">BukovskyART</div>
+        <p class="text-xs text-slate-400 mt-1">Official merchandise and graphic design collection. Fulfilled and printed with love worldwide by TeePublic.</p>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="https://www.teepublic.com/user/bukovskyart" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white bg-slate-900 border border-slate-800 transition">
+          Full TeePublic Store (2,670+)
+        </a>
+        <a href="https://www.instagram.com/bukovskyart" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white bg-slate-900 border border-slate-800 transition">
+          Instagram @bukovskyart
+        </a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-500 mt-8 pt-8 border-t border-slate-900">
+      © 2026 BukovskyART. All graphic designs and artwork protected. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    const DESIGNS = [
+      {
+        id: "46895188",
+        title: "Total Solar Eclipse Totality Astronomy Souvenir",
+        category: "space",
+        badge: "🏆 #1 All-Time Best Seller",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "311+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/46895188-total-solar-eclipse-totality-astronomy-souvenir",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/46895188_0/1687442560/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_-50_2_583x,s_630,q_90.jpg",
+        tags: "total solar eclipse totality astronomy stargazing space"
+      },
+      {
+        id: "66117323",
+        title: "Merry Stitchmas Cute Blue Alien Holiday Christmas",
+        category: "holidays",
+        badge: "🔥 Holiday Top Pick",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "36+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/66117323-merry-stitchmas-cute-blue-alien-holiday-christmas",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/66117323_2/1726582191/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_3_71_470x,s_630,q_90.jpg",
+        tags: "stitchmas stitch christmas holiday alien cute lilo"
+      },
+      {
+        id: "68028828",
+        title: "Merry Grinchmas Festive Green Holiday Sarcasm",
+        category: "holidays",
+        badge: "🔥 Holiday Top Pick",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "29+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/68028828-merry-grinchmas-festive-green-holiday-sarcasm",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/68028828_0/1730730620/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_18_27_423x,s_630,q_90.jpg",
+        tags: "grinch grinchmas merry grinchmas christmas holiday green sarcasm"
+      },
+      {
+        id: "63361172",
+        title: "First Of All I'm A Delight Sarcastic Funny Quote",
+        category: "sarcasm",
+        badge: "✨ Viral Quote",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "26+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/63361172-first-of-all-im-a-delight-sarcastic-funny-quote",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/63361172_0/1721726890/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_21_29_418x,s_630,q_90.jpg",
+        tags: "delight first of all im a delight sarcasm funny quote sassy"
+      },
+      {
+        id: "47420997",
+        title: "Official Crayon Eater Funny Military Humor & Art Lovers",
+        category: "sarcasm",
+        badge: "🎖️ Military Humor",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "25+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/47420997-official-crayon-eater-funny-military-humor-and-art",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/47420997_0/1688542531/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        tags: "crayon eater military humor marine funny veteran gag"
+      },
+      {
+        id: "49618878",
+        title: "AAA Battery Low Social Energy Introvert Humor",
+        category: "sarcasm",
+        badge: "🔋 Introvert Mood",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "19+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/49618878-aaa-battery-low-social-energy-introvert-humor",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/49618878_0/1692777928/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_28_70_418x,s_630,q_90.jpg",
+        tags: "aaa battery low social energy introvert tired mood funny"
+      },
+      {
+        id: "53528043",
+        title: "Gremlins Christmas Retro 80s Holiday Movie Gizmo",
+        category: "holidays",
+        badge: "🎄 80s Retro",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "19+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/53528043-gremlins-christmas-retro-80s-holiday-movie-gizmo",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/53528043_0/1700671180/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_26_47_423x,s_630,q_90.jpg",
+        tags: "gremlins gizmo christmas holiday 80s retro movie xmas"
+      },
+      {
+        id: "53166626",
+        title: "Jack Skellington Santa Sandy Claws Holiday Mashup",
+        category: "holidays",
+        badge: "🎃 Spooky Christmas",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "18+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/53166626-jack-skellington-santa-sandy-claws-holiday-mashup",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/53166626_0/1699972843/i_m:bi_production_blanks_qe3008lhp5hquxmwp4a0_1462829017,c_43_34_x557,s_630,q_90.jpg",
+        tags: "jack skellington santa sandy claws nightmare before christmas gothic"
+      },
+      {
+        id: "55695242",
+        title: "Only Groundhog Punxsutawney Winter Prediction",
+        category: "food",
+        badge: "🪵 Groundhog Day",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "18+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/55695242-only-groundhog-punxsutawney-winter-prediction",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/55695242_0/1703841920/i_m:bi_production_blanks_qe3008lhp5hquxmwp4a0_1462829017,c_0_0_470x,s_630,q_90.jpg",
+        tags: "only groundhog punxsutawney phil winter marmot wildlife cute"
+      },
+      {
+        id: "53166741",
+        title: "Spooky Christmas Skeleton Santa Pumpkin King",
+        category: "holidays",
+        badge: "💀 Gothic Holiday",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "16+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/53166741-spooky-christmas-skeleton-santa-pumpkin-king",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/53166741_0/1699972966/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_22_46_437x,s_630,q_90.jpg",
+        tags: "skeleton santa jack pumpkin king gothic christmas horror dark holiday"
+      },
+      {
+        id: "52793651",
+        title: "Giving Thanks Sarcastic Holiday Feast Humor",
+        category: "holidays",
+        badge: "🦃 Thanksgiving",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "15+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/52793651-giving-thanks-sarcastic-holiday-feast-humor",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/52793651_0/1699191291/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_18_92_423x,s_630,q_90.jpg",
+        tags: "giving thanks thanksgiving grinch funny holiday feast turkey"
+      },
+      {
+        id: "54595195",
+        title: "Happy Chrismukkah Festive Inclusivity Hanukkah & Christmas",
+        category: "holidays",
+        badge: "🕎 Chrismukkah",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "14+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/54595195-happy-chrismukkah-festive-holiday-inclusivity-hanu",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/54595195_0/1702396654/i_m:bi_production_blanks_h778z1f0n6g0xugjpxxm_1462829020,c_14_46_437x,s_630,q_90.jpg",
+        tags: "chrismukkah hanukkah christmas menorah chanukah holiday inclusive"
+      },
+      {
+        id: "58381539",
+        title: "Tulip Festival Pella Iowa Dutch Heritage Floral Art",
+        category: "travel",
+        badge: "🌷 Dutch Heritage",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "13+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/58381539-tulip-festival-pella-iowa-dutch-heritage-floral-ar",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/58381539_0/1710254325/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_23_59_414x,s_630,q_90.jpg",
+        tags: "tulip festival pella iowa dutch heritage floral flower travel"
+      },
+      {
+        id: "76742367",
+        title: "Luthen Rael Artifacts & Antiquities Galactic Lore Shop",
+        category: "space",
+        badge: "🪐 Sci-Fi Lore",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "12+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/76742367-luthen-rael-artifacts-and-antiquities-galactic-lor",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/76742367_0/1750849377/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_5_0_x626,s_630,q_90.jpg",
+        tags: "luthen rael artifacts antiquities coruscant andor rebel sci fi star"
+      },
+      {
+        id: "56528197",
+        title: "Bones Underground Hip Hop Skull Trap Aesthetic",
+        category: "music",
+        badge: "💀 Street Trap",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "10+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/56528197-bones-underground-hip-hop-skull-trap-aesthetic",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/56528197_0/1705236674/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_x626,s_630,q_90.jpg",
+        tags: "bones rapper hip hop skull underground rap trap grunge"
+      },
+      {
+        id: "53691321",
+        title: "Total Solar Eclipse Path Of Totality Astronomy Gift",
+        category: "space",
+        badge: "☀️ Totality",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "9+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/53691321-total-solar-eclipse-path-of-totality-astronomy-gif",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/53691321_0/1700988543/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_-3_58_470x,s_630,q_90.jpg",
+        tags: "total solar eclipse totality astronomy path celestial space"
+      },
+      {
+        id: "65021965",
+        title: "Spooky Cute Blue Alien Halloween Costume Trick Or Treat",
+        category: "holidays",
+        badge: "🎃 Spooky Cute",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "8+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/65021965-spooky-cute-blue-alien-halloween-costume-trick-or-",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/65021965_0/1724670555/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_27_24_442x,s_630,q_90.jpg",
+        tags: "halloween stitch spooky alien trick or treat cute monster"
+      },
+      {
+        id: "51302606",
+        title: "Cute Spooky Alien Halloween Pumpkin Magic",
+        category: "holidays",
+        badge: "🎃 Halloween",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "7+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/51302606-cute-spooky-alien-halloween-pumpkin-magic",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/51302606_0/1696241673/i_m:bi_production_blanks_y1sjpsm3xn47pc1r6s6f_1681922651,c_11_91_428x,s_630,q_90.jpg",
+        tags: "halloween alien pumpkin spooky cute lilo stitch"
+      },
+      {
+        id: "63408585",
+        title: "First Of All I'm A Delight Sassy Sarcastic Attitude",
+        category: "sarcasm",
+        badge: "✨ Sassy Mood",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "6+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/63408585-first-of-all-im-a-delight-sassy-sarcastic-attitude",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/63408585_0/1721804560/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_39_38_x551,s_630,q_90.jpg",
+        tags: "first of all im a delight sassy sarcastic attitude witty"
+      },
+      {
+        id: "69120412",
+        title: "Support Live Music Vintage Rock Concert Band Lover",
+        category: "music",
+        badge: "🎸 Rock & Roll",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "6+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/69120412-support-live-music-vintage-rock-concert-band-lover",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/69120412_1/1733130258/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_29_14_432x,s_630,q_90.jpg",
+        tags: "support live music vintage rock concert band guitar gig"
+      },
+      {
+        id: "56737981",
+        title: "Chicken Parmigiana Classic Italian Food Lover & Parmy",
+        category: "food",
+        badge: "🍗 Parmy Army",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "6+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/56737981-chicken-parmigiana-classic-italian-food-lover-and-",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/56737981_0/1705681775/i_m:bi_production_blanks_qe3008lhp5hquxmwp4a0_1462829017,c_31_39_418x,s_630,q_90.jpg",
+        tags: "chicken parmigiana italian food foodie parmy pasta dinner"
+      },
+      {
+        id: "58581046",
+        title: "Solar Eclipse Birthday Celebration Celestial Totality",
+        category: "space",
+        badge: "🎂 Eclipse B-Day",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "5+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/58581046-solar-eclipse-birthday-celebration-celestial-total",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/58581046_0/1710836931/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_26_37_428x,s_630,q_90.jpg",
+        tags: "solar eclipse birthday celestial totality april party"
+      },
+      {
+        id: "52540787",
+        title: "Festive Holiday Grinchmas Christmas Party Sweater",
+        category: "holidays",
+        badge: "🎄 Ugly Sweater",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "5+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/52540787-festive-holiday-grinchmas-christmas-party-sweater",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/52540787_0/1698670509/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_19_56_432x,s_630,q_90.jpg",
+        tags: "grinchmas christmas grinch holiday green ugly sweater party"
+      },
+      {
+        id: "52547235",
+        title: "Grinch Christmas Girl Holiday Cheerful Mischief",
+        category: "holidays",
+        badge: "🎀 Holiday Girl",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "5+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/52547235-grinch-christmas-girl-holiday-cheerful-mischief",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/52547235_0/1698681948/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_17_18_442x,s_630,q_90.jpg",
+        tags: "grinch christmas girl holiday mischief cute green festive"
+      },
+      {
+        id: "52579426",
+        title: "Merry Grinchmas Green Holiday Sarcastic Christmas",
+        category: "holidays",
+        badge: "🎄 Holiday Cheer",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "5+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/52579426-merry-grinchmas-green-holiday-sarcastic-christmas",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/52579426_0/1698739953/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_14_32_442x,s_630,q_90.jpg",
+        tags: "merry grinchmas green holiday sarcastic christmas coffee"
+      },
+      {
+        id: "52916441",
+        title: "Grinchmas Holiday Cheer Sarcastic Winter Christmas",
+        category: "holidays",
+        badge: "🎄 Winter Festive",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "5+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/52916441-grinchmas-holiday-cheer-sarcastic-winter-christmas",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/52916441_0/1699448040/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_21_37_432x,s_630,q_90.jpg",
+        tags: "grinchmas holiday cheer sarcastic winter christmas pajama"
+      },
+      {
+        id: "53121797",
+        title: "Stitchmas Festive Holiday Cute Alien New Year",
+        category: "holidays",
+        badge: "✨ Stitchmas",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "5+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/53121797-stitchmas-festive-holiday-cute-alien-new-year",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/53121797_0/1699883921/i_m:bi_production_blanks_jaeeqnv4r8crsxalh03n_1571669489,c_36_78_414x,s_630,q_90.jpg",
+        tags: "stitchmas festive holiday cute alien new year winter"
+      },
+      {
+        id: "53609262",
+        title: "Cat Playing Bass Guitar Cool Musician Feline Art",
+        category: "music",
+        badge: "🐱 Bassist Cat",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "5+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/53609262-cat-playing-bass-guitar-cool-musician-feline-art",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/53609262_0/1700822059/i_m:bi_production_blanks_qe3008lhp5hquxmwp4a0_1462829017,c_17_72_442x,s_630,q_90.jpg",
+        tags: "cat playing bass guitar musician feline art bassist jazz rock"
+      },
+      {
+        id: "69120521",
+        title: "Support Live Music Indie Bands Rock Concert Sound",
+        category: "music",
+        badge: "🎸 Indie Band",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "5+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/69120521-support-live-music-indie-bands-rock-concert-sound",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/69120521_0/1733130329/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_6_52_447x,s_630,q_90.jpg",
+        tags: "support live music indie bands rock concert stage gig"
+      },
+      {
+        id: "72831962",
+        title: "Pella Iowa Tulip Festival Vibrant Spring Blooms",
+        category: "travel",
+        badge: "🌷 Spring Floral",
+        price: "$16.00",
+        regularPrice: "$22.00",
+        sales: "5+ sold",
+        productUrl: "https://www.teepublic.com/t-shirt/72831962-pella-iowa-tulip-festival-vibrant-spring-blooms",
+        imageUrl: "https://images.teepublic.com/derived/production/designs/72831962_2/1740732089/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_32_38_418x,s_630,q_90.jpg",
+        tags: "pella iowa tulip festival spring blooms dutch flowers travel"
+      }
+    ];
+
+    let currentCategory = 'all';
+    let searchQuery = '';
+
+    function renderGrid() {
+      const container = document.getElementById('gridContainer');
+      const noResults = document.getElementById('noResults');
+      const visibleCount = document.getElementById('visibleCount');
+
+      const filtered = DESIGNS.filter(item => {
+        const matchesCategory = (currentCategory === 'all') || (item.category === currentCategory);
+        const q = searchQuery.toLowerCase().trim();
+        const matchesSearch = !q || 
+                              item.title.toLowerCase().includes(q) || 
+                              item.tags.toLowerCase().includes(q) || 
+                              item.badge.toLowerCase().includes(q);
+        return matchesCategory && matchesSearch;
+      });
+
+      visibleCount.textContent = filtered.length;
+
+      if (filtered.length === 0) {
+        container.innerHTML = '';
+        noResults.classList.remove('hidden');
+        return;
+      }
+
+      noResults.classList.add('hidden');
+      container.innerHTML = filtered.map(item => `
+        <div class="product-card rounded-2xl overflow-hidden flex flex-col group">
+          <!-- Image Container (Clickable) -->
+          <a href="${item.productUrl}" target="_blank" rel="noopener noreferrer" 
+             class="block relative aspect-square overflow-hidden bg-slate-900/60 p-4 flex items-center justify-center cursor-pointer">
+            <span class="absolute top-3 left-3 z-10 text-[11px] font-bold px-2.5 py-1 rounded-lg bg-black/75 backdrop-blur-md text-emerald-400 border border-emerald-500/30">
+              ${item.badge}
+            </span>
+            <img src="${item.imageUrl}" alt="${item.title}" loading="lazy"
+                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute inset-0 bg-emerald-500/5 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
+          </a>
+
+          <!-- Details -->
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-display font-bold text-white text-base leading-snug line-clamp-2 group-hover:text-emerald-400 transition-colors">
+                <a href="${item.productUrl}" target="_blank" rel="noopener noreferrer">
+                  ${item.title}
+                </a>
+              </h3>
+              <div class="flex items-center justify-between mt-3 text-xs text-slate-400">
+                <span>Classic Unisex Tee</span>
+                <span class="text-slate-500 font-medium">${item.sales}</span>
+              </div>
+            </div>
+
+            <!-- Price & CTA -->
+            <div class="mt-5 pt-4 border-t border-slate-800/80 flex items-center justify-between gap-3">
+              <div>
+                <span class="text-xs text-slate-500 line-through">${item.regularPrice}</span>
+                <div class="font-display font-extrabold text-lg text-emerald-400">${item.price}</div>
+              </div>
+              <a href="${item.productUrl}" target="_blank" rel="noopener noreferrer" 
+                 class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs uppercase tracking-wider transition-all shadow-md shadow-emerald-500/20 whitespace-nowrap">
+                <span>Buy Now</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function filterCategory(cat) {
+      currentCategory = cat;
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.classList.add('bg-emerald-500', 'text-black', 'shadow-md', 'shadow-emerald-500/20');
+          btn.classList.remove('bg-slate-800/80', 'text-slate-300');
+        } else {
+          btn.classList.remove('bg-emerald-500', 'text-black', 'shadow-md', 'shadow-emerald-500/20');
+          btn.classList.add('bg-slate-800/80', 'text-slate-300');
+        }
+      });
+      renderGrid();
+    }
+
+    function resetFilters() {
+      document.getElementById('searchInput').value = '';
+      searchQuery = '';
+      filterCategory('all');
+    }
+
+    document.getElementById('searchInput').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderGrid();
+    });
+
+    // Initial Render
+    renderGrid();
+  </script>
+</body>
+</html>
